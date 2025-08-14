@@ -1,0 +1,149 @@
+body {
+    font-family: "Raleway", sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1.25rem;
+}
+
+#Hero-Section {
+    background-image: url("../img/cv.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+}
+
+#Hero-Section .ms-auto.col-12.col-md-7 {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#acerca-de-mi {
+    background-color: #343a40 !important;
+    color: #fff !important;
+    padding: 5rem;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+}
+
+#acerca-de-mi h2 {
+    color: #fff;
+}
+
+#acerca-de-mi .text-info {
+    color: #17a2b8 !important;
+}
+
+#educacion {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    padding: 3rem;
+}
+
+#educacion .card {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+}
+
+#educacion .card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+#experiencia {
+    background-color: #343a40 !important;
+}
+
+#experiencia h2 {
+    color: #fff;
+}
+
+#experiencia .image-top {
+    height: 250px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-hover {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+#portafolio {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    padding: 3rem;
+}
+
+#portafolio .card-project {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#portafolio .card-project img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+#portafolio .card-project img:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+#contacto {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    padding: 3rem;
+}
+
+#contacto form label {
+    font-weight: 700;
+    color: #373a3c;
+}
+
+#contacto .form-control {
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    color: #495057;
+}
+
+footer {
+    background-color: #212529 !important;
+}
+
+@media (max-width: 768px) {
+    #contacto form label {
+        font-weight: 400;
+    }
+
+    .navbar-brand {
+        width: 100px;
+    }
+}
